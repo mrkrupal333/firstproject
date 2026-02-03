@@ -1,0 +1,397 @@
+.yes-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, #fff0f6 0%, #ffe4f1 50%, #ffd8eb 100%);
+  overflow-x: hidden;
+  padding: 2rem;
+}
+
+.yes-background-hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-heart {
+  position: absolute;
+  font-size: 2rem;
+}
+
+.yes-content {
+  position: relative;
+  z-index: 10;
+  max-width: 900px;
+  width: 100%;
+}
+
+.celebration-icon {
+  font-size: 5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 10px 20px rgba(255, 107, 157, 0.3));
+}
+
+.yes-title {
+  font-size: 4rem;
+  text-align: center;
+  color: #c83771;
+  margin-bottom: 1rem;
+  text-shadow: 3px 3px 6px rgba(255, 182, 193, 0.4);
+  line-height: 1.2;
+}
+
+.yes-subtitle {
+  font-size: 1.8rem;
+  text-align: center;
+  color: #ff6b9d;
+  margin-bottom: 3rem;
+  font-weight: 600;
+}
+
+.love-letter {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 30px;
+  padding: 3rem;
+  box-shadow: 0 20px 60px rgba(255, 107, 157, 0.2),
+              0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+  border: 3px solid rgba(255, 182, 193, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.letter-header {
+  border-bottom: 2px solid rgba(255, 107, 157, 0.2);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.header-hearts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 2rem;
+  color: #c83771;
+  font-family: 'Pacifico', cursive;
+}
+
+.header-hearts span:first-child,
+.header-hearts span:last-child {
+  font-size: 2.5rem;
+  animation: heartbeat 1.5s infinite;
+}
+
+.letter-content {
+  color: #4a5568;
+  line-height: 1.8;
+}
+
+.letter-paragraph {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  text-align: justify;
+  color: #2d3748;
+}
+
+.photo-placeholder {
+  width: 100%;
+  height: 350px;
+  background: linear-gradient(135deg, #ffd1dc 0%, #ffb6c1 50%, #ffb3d9 100%);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0;
+  border: 3px dashed rgba(255, 107, 157, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.photo-placeholder::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.3) 50%, 
+    transparent 100%
+  );
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.placeholder-icon {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  opacity: 0.6;
+}
+
+.placeholder-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #c83771;
+  margin-bottom: 0.5rem;
+}
+
+.placeholder-subtext {
+  font-size: 1rem;
+  color: #ff6b9d;
+  font-style: italic;
+}
+
+.reasons-section {
+  background: linear-gradient(135deg, #fff5f8 0%, #ffe8f0 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  margin: 2rem 0;
+  border: 2px solid rgba(255, 182, 193, 0.3);
+}
+
+.reasons-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #c83771;
+  margin-bottom: 2rem;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.reason-card {
+  background: white;
+  padding: 2rem 1rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(255, 107, 157, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid rgba(255, 182, 193, 0.2);
+}
+
+.reason-card:hover {
+  box-shadow: 0 10px 30px rgba(255, 107, 157, 0.2);
+  border-color: rgba(255, 107, 157, 0.4);
+}
+
+.reason-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.reason-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ff6b9d;
+}
+
+.closing {
+  font-weight: 500;
+  color: #c83771;
+}
+
+.signature {
+  margin-top: 3rem;
+  text-align: right;
+  font-family: 'Pacifico', cursive;
+}
+
+.signature-line {
+  font-size: 1.3rem;
+  color: #ff6b9d;
+  margin-bottom: 0.5rem;
+}
+
+.signature-name {
+  font-size: 1.8rem;
+  color: #c83771;
+}
+
+.floating-hearts-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+  font-size: 2rem;
+}
+
+.bottom-heart {
+  display: inline-block;
+  filter: drop-shadow(0 5px 10px rgba(255, 107, 157, 0.3));
+}
+
+@media (max-width: 768px) {
+  .yes-title {
+    font-size: 2.8rem;
+    line-height: 1.2;
+  }
+
+  .yes-subtitle {
+    font-size: 1.4rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .celebration-icon {
+    font-size: 4rem;
+  }
+
+  .love-letter {
+    padding: 2.5rem 2rem;
+    border-radius: 25px;
+  }
+
+  .header-hearts {
+    font-size: 1.6rem;
+    flex-wrap: wrap;
+  }
+
+  .letter-paragraph {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  .photo-placeholder {
+    height: 280px;
+  }
+
+  .placeholder-icon {
+    font-size: 4rem;
+  }
+
+  .placeholder-text {
+    font-size: 1.3rem;
+  }
+
+  .reasons-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .reasons-title {
+    font-size: 1.7rem;
+  }
+
+  .reason-card {
+    padding: 1.8rem 1.2rem;
+  }
+
+  .floating-hearts-bottom {
+    gap: 1.2rem;
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .yes-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .yes-title {
+    font-size: 2.2rem;
+  }
+
+  .yes-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .celebration-icon {
+    font-size: 3.5rem;
+  }
+
+  .love-letter {
+    padding: 2rem 1.5rem;
+  }
+
+  .header-hearts {
+    font-size: 1.4rem;
+  }
+
+  .letter-paragraph {
+    font-size: 1rem;
+  }
+
+  .photo-placeholder {
+    height: 220px;
+  }
+
+  .placeholder-icon {
+    font-size: 3.5rem;
+  }
+
+  .placeholder-text {
+    font-size: 1.1rem;
+  }
+
+  .placeholder-subtext {
+    font-size: 0.9rem;
+  }
+
+  .reasons-title {
+    font-size: 1.5rem;
+  }
+
+  .reason-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .reason-icon {
+    font-size: 2.5rem;
+  }
+
+  .reason-text {
+    font-size: 1rem;
+  }
+
+  .signature-line {
+    font-size: 1.1rem;
+  }
+
+  .signature-name {
+    font-size: 1.5rem;
+  }
+
+  .floating-hearts-bottom {
+    gap: 1rem;
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .yes-title {
+    font-size: 1.9rem;
+  }
+
+  .yes-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .love-letter {
+    padding: 1.5rem 1rem;
+  }
+
+  .letter-paragraph {
+    font-size: 0.95rem;
+  }
+
+  .photo-placeholder {
+    height: 200px;
+  }
+}
