@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import Confetti from 'react-confetti';
 import './YesPage.css';
+import asset1 from '../assets/asset1.jpeg';
+
 
 const YesPage = () => {
   const [showConfetti, setShowConfetti] = useState(true);
@@ -19,7 +21,7 @@ const YesPage = () => {
     };
 
     window.addEventListener('resize', handleResize);
-    
+
     const timer = setTimeout(() => {
       setShowConfetti(false);
     }, 10000);
@@ -68,19 +70,19 @@ const YesPage = () => {
         ))}
       </div>
 
-      <motion.div 
+      <motion.div
         className="yes-content"
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
-        <motion.div 
+        <motion.div
           className="celebration-icon"
-          animate={{ 
+          animate={{
             rotate: [0, 10, -10, 10, 0],
             scale: [1, 1.2, 1, 1.1, 1]
           }}
-          transition={{ 
+          transition={{
             duration: 2,
             repeat: Infinity,
             ease: "easeInOut"
@@ -89,7 +91,7 @@ const YesPage = () => {
           🎉
         </motion.div>
 
-        <motion.h1 
+        <motion.h1
           className="yes-title"
           initial={{ y: -50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -98,7 +100,7 @@ const YesPage = () => {
           Yay! You Said Yes! 💖
         </motion.h1>
 
-        <motion.div 
+        <motion.div
           className="yes-subtitle"
           initial={{ y: -30, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -107,7 +109,7 @@ const YesPage = () => {
           You just made me the happiest person alive! 🥰
         </motion.div>
 
-        <motion.div 
+        <motion.div
           className="love-letter"
           initial={{ y: 50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -123,29 +125,37 @@ const YesPage = () => {
 
           <div className="letter-content">
             <p className="letter-paragraph">
-              From the moment I met you, my world became brighter and more beautiful. 
-              Every day with you feels like a dream come true, and I'm so grateful for 
+              From the moment I met you, my world became brighter and more beautiful.
+              Every day with you feels like a dream come true, and I'm so grateful for
               every smile, every laugh, and every moment we share together.
             </p>
 
             <div className="photo-placeholder">
-              <div className="placeholder-icon">📷</div>
-              <div className="placeholder-text">Our Special Moments</div>
-              <div className="placeholder-subtext">
-                (Add your photos to src/assets/ folder)
+              <motion.img
+                src={asset1}
+                alt="Our Special Moments"
+                className="photo-image"
+                initial={{ opacity: 0, scale: 1.2 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
+              />
+
+              <div className="photo-overlay">
+                <div className="placeholder-text">Our Special Moments</div>
               </div>
             </div>
 
+
             <p className="letter-paragraph">
-              You make my heart skip a beat with your kindness, your laughter, and the 
-              way you light up every room you enter. Being with you feels like home, 
+              You make my heart skip a beat with your kindness, your laughter, and the
+              way you light up every room you enter. Being with you feels like home,
               and I can't wait to create countless more memories together.
             </p>
 
             <div className="reasons-section">
               <h3 className="reasons-title">Why I Love You ✨</h3>
               <div className="reasons-grid">
-                <motion.div 
+                <motion.div
                   className="reason-card"
                   whileHover={{ scale: 1.05, rotate: 2 }}
                   transition={{ type: "spring", stiffness: 300 }}
@@ -153,7 +163,7 @@ const YesPage = () => {
                   <div className="reason-icon">😊</div>
                   <div className="reason-text">Your beautiful smile</div>
                 </motion.div>
-                <motion.div 
+                <motion.div
                   className="reason-card"
                   whileHover={{ scale: 1.05, rotate: -2 }}
                   transition={{ type: "spring", stiffness: 300 }}
@@ -161,7 +171,7 @@ const YesPage = () => {
                   <div className="reason-icon">💫</div>
                   <div className="reason-text">Your amazing personality</div>
                 </motion.div>
-                <motion.div 
+                <motion.div
                   className="reason-card"
                   whileHover={{ scale: 1.05, rotate: 2 }}
                   transition={{ type: "spring", stiffness: 300 }}
@@ -169,7 +179,7 @@ const YesPage = () => {
                   <div className="reason-icon">🌟</div>
                   <div className="reason-text">The way you make me feel</div>
                 </motion.div>
-                <motion.div 
+                <motion.div
                   className="reason-card"
                   whileHover={{ scale: 1.05, rotate: -2 }}
                   transition={{ type: "spring", stiffness: 300 }}
@@ -181,19 +191,19 @@ const YesPage = () => {
             </div>
 
             <p className="letter-paragraph closing">
-              Thank you for saying yes to being my Valentine. I promise to cherish you, 
-              make you laugh, and fill your days with love and happiness. Here's to us 
+              Thank you for saying yes to being my Valentine. I promise to cherish you,
+              make you laugh, and fill your days with love and happiness. Here's to us
               and all the beautiful moments yet to come! 💖
             </p>
 
             <div className="signature">
               <div className="signature-line">With all my love,</div>
-              <div className="signature-name">Your Valentine 💕</div>
+              <div className="signature-name">Your KRUPAL 💕</div>
             </div>
           </div>
         </motion.div>
 
-        <motion.div 
+        <motion.div
           className="floating-hearts-bottom"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
